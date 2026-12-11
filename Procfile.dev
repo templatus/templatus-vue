@@ -1,2 +1,4 @@
+caddy: bin/caddy
+web: bin/rails server -p $((3000 + DEV_PORT_OFFSET))
 vite: bin/vite dev
 browser: bin/open && while true; do sleep 60; done

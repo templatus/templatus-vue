@@ -41,7 +41,7 @@ export default defineConfig({
   },
   server: {
     hmr: {
-      host: 'vite.templatus-vue.test',
+      host: 'vite.templatus-vue.localhost',
       clientPort: 443,
     },
   },
