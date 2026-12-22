@@ -22,7 +22,7 @@
     "tailwindcss": "^4.3.5",
     "timeago.js": "^4.3.1",
     "typescript": "^6.0.3",
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "vue-router": "^5.7.6"
   },
   "resolutions": {
