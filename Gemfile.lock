@@ -118,6 +118,7 @@ GEM
     dry-cli (1.4.1)
     erb (6.1.0)
     erubi (1.13.1)
+    ffi (1.17.4)
     ffi (1.17.4-arm64-darwin)
     ffi (1.17.4-x86_64-linux-gnu)
     ffi (1.17.4-x86_64-linux-musl)
@@ -183,6 +184,7 @@ GEM
       mime-types-data (~> 3.2025, >= 3.2025.0507)
     mime-types-data (3.2026.1222)
     mini_mime (1.1.5)
+    mini_portile2 (2.8.9)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
@@ -199,6 +201,9 @@ GEM
     net-smtp (0.5.2)
       net-protocol
     nio4r (2.8.1)
+    nokogiri (1.20.0)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.20.0-arm64-darwin)
       racc (~> 1.4)
     nokogiri (1.20.0-x86_64-linux-gnu)
@@ -213,6 +218,7 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
+    pg (1.7.1)
     pg (1.7.1-arm64-darwin)
     pg (1.7.1-x86_64-linux)
     pg (1.7.1-x86_64-linux-musl)
@@ -223,6 +229,7 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
+    prism (2.3.0)
     prism (2.3.0-arm64-darwin)
     prism (2.3.0-x86_64-linux-gnu)
     prism (2.3.0-x86_64-linux-musl)
@@ -439,7 +446,7 @@ DEPENDENCIES
   vite_rails
 
 RUBY VERSION
-  ruby 4.0.10
+  ruby 4.1.0
 
 BUNDLED WITH
   4.1.4
