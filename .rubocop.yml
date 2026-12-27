@@ -1,6 +1,3 @@
-inherit_from:
-  - node_modules/@prettier/plugin-ruby/rubocop.yml
-
 plugins:
   - rubocop-performance
   - rubocop-rails
@@ -100,7 +97,30 @@ Style/StringLiteralsInInterpolation:
 Style/RequireOrder:
   Enabled: false
 
+Style/QuotedSymbols:
+  EnforcedStyle: single_quotes
+
+Style/TrailingCommaInArrayLiteral:
+  EnforcedStyleForMultiline: comma
+
+Style/TrailingCommaInArguments:
+  EnforcedStyleForMultiline: comma
+
+Style/TrailingCommaInHashLiteral:
+  EnforcedStyleForMultiline: comma
+
+Style/Lambda:
+  EnforcedStyle: line_count_dependent
+
+Style/EmptyMethod:
+  Enabled: false
+
 ### Layout
+
+# Collapses deliberately wrapped multi-line calls into long one-liners.
+# Off by default in RuboCop, only active here because of EnabledByDefault.
+Layout/RedundantLineBreak:
+  Enabled: false
 
 Layout/LineLength:
   Max: 190

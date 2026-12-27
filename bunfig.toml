@@ -3,3 +3,14 @@
 # three days ago, leaving time for malicious releases to be caught and yanked.
 # Matches the cooldown Dependabot applies to the bun ecosystem.
 minimumReleaseAge = 259200 # seconds (3 days)
+
+# The rules are in eslint.config.mjs. `bun lint` needs that file, because it
+# skips .vue files without it.
+[lint]
+# A warning must fail too.
+maxWarnings = 0
+
+[fmt]
+singleQuote = true
+sortTailwindcss = true
+ignorePatterns = ["public/", "vendor/", "tsconfig.json"]

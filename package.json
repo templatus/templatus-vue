@@ -2,10 +2,11 @@
   "name": "templatus-vue",
   "private": true,
   "scripts": {
-    "format": "prettier . --write --plugin=@prettier/plugin-ruby --plugin=prettier-plugin-tailwindcss",
+    "format": "bun fmt",
+    "format:check": "bun fmt --check",
     "test": "TZ=UTC vitest run",
-    "lint": "eslint --cache .",
-    "tsc": "vue-tsc --noEmit",
+    "lint": "bun lint",
+    "check": "vue-tsc --noEmit",
     "size": "size-limit"
   },
   "dependencies": {
@@ -31,34 +32,31 @@
   "version": "0.1.0",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@prettier/plugin-ruby": "^4.0.4",
     "@size-limit/file": "^14.3.0",
     "@tailwindcss/vite": "^4.3.5",
-    "@typescript-eslint/eslint-plugin": "^8.77.0",
-    "@typescript-eslint/parser": "^8.77.0",
     "@vitejs/plugin-vue": "^6.1.2",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/eslint-plugin": "^1.6.28",
-    "@vue/eslint-config-prettier": "^10.2.0",
     "@vue/eslint-config-typescript": "^14.9.0",
     "@vue/test-utils": "^2.6.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-vue": "^10.14.0",
     "jsdom": "^31.3.0",
     "playwright": "^1.66.1",
-    "prettier": "^3.10.3",
-    "prettier-plugin-tailwindcss": "^0.8.1",
     "size-limit": "^14.3.0",
     "tslib": "^2.9.1",
+    "typescript-eslint": "^8.77.0",
     "vite": "^8.4.6",
     "vite-plugin-full-reload": "^1.2.0",
     "vite-plugin-rails": "^0.6.0",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.4.4"
   },
-  "trustedDependencies": ["@tailwindcss/oxide", "vite"],
+  "trustedDependencies": [
+    "@tailwindcss/oxide",
+    "vite"
+  ],
   "size-limit": [
     {
       "limit": "80 kB",
@@ -66,6 +64,6 @@
     }
   ],
   "engines": {
-    "bun": "1.3.x"
+    "bun": "1.5.x"
   }
 }

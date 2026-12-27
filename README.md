@@ -42,14 +42,14 @@ https://github.com/templatus/templatus-inertia/
 - [Overmind](https://github.com/DarthSim/overmind) for starting up the application locally (Procfile handling like Foreman)
 - [dotenv](https://github.com/bkeepers/dotenv) to load environment variables from .env into ENV
 - [TypeScript](https://www.typescriptlang.org/) for writing strongly-typed JavaScript
-- [Prettier](https://prettier.io/) for auto-formatting TypeScript and Ruby code in Visual Studio Code
+- [`bun fmt`](https://bun.com/docs/format) for formatting TypeScript, Vue, CSS and more
 - [annotate](https://github.com/ctran/annotate_models) for annotating models and routes
 
 ### Linting and testing
 
-- [RuboCop](https://rubocop.org/) for Ruby static code analysis
+- [RuboCop](https://rubocop.org/) for Ruby static code analysis and formatting
 - [RSpec](https://rspec.info/) for Ruby testing
-- [ESLint](https://eslint.org/) for TypeScript static code analysis
+- [`bun lint`](https://bun.com/docs/lint) with [ESLint](https://eslint.org/) plugins for static code analysis of TypeScript and Vue
 - [Vitest](https://vitest.dev/) for TypeScript unit testing
 - [Capybara](https://github.com/teamcapybara/capybara) with [Playwright](https://playwright.dev/) for system testing
 
@@ -204,16 +204,12 @@ RuboCop:
 bin/rubocop
 ```
 
-ESLint:
+TypeScript and Vue (linting, type checking and formatting):
 
 ```
 bun run lint
-```
-
-TypeScript compiler:
-
-```
-bun run tsc
+bun run check
+bun run format:check   # or `bun run format` to fix
 ```
 
 ### Running tests locally

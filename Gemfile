@@ -84,9 +84,6 @@ group :development do
   # Guard gem for RSpec (https://github.com/guard/guard-rspec)
   gem 'guard-rspec', require: false
 
-  # prettier plugin for the Ruby programming language (https://github.com/prettier/plugin-ruby#readme)
-  gem 'prettier'
-
   # A gem for generating annotations for Rails projects. (https://github.com/drwl/annotaterb)
   gem 'annotaterb'
 end

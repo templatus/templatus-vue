@@ -6,10 +6,10 @@ describe ClientIpScrubber do
   it 'removes the Client-IP header' do
     _code, env =
       middleware.call env_for(
-                        'http://example.com/',
-                        'HTTP_CLIENT_IP' => '127.0.0.1',
-                        'HTTP_X_FORWARDED_FOR' => '103.215.74.185',
-                      )
+        'http://example.com/',
+        'HTTP_CLIENT_IP' => '127.0.0.1',
+        'HTTP_X_FORWARDED_FOR' => '103.215.74.185',
+      )
 
     expect(env).not_to have_key('HTTP_CLIENT_IP')
     expect(env['HTTP_X_FORWARDED_FOR']).to eq('103.215.74.185')

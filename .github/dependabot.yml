@@ -71,7 +71,6 @@ updates:
         patterns:
           - '@tailwindcss/*'
           - 'tailwindcss'
-          - 'prettier-plugin-tailwindcss'
       vitest:
         patterns:
           - 'vitest'

@@ -118,7 +118,6 @@ GEM
     dry-cli (1.4.1)
     erb (6.1.0)
     erubi (1.13.1)
-    ffi (1.17.4)
     ffi (1.17.4-arm64-darwin)
     ffi (1.17.4-x86_64-linux-gnu)
     ffi (1.17.4-x86_64-linux-musl)
@@ -141,11 +140,6 @@ GEM
       guard (~> 2.1)
       guard-compat (~> 1.1)
       rspec (>= 2.99.0, < 4.0)
-    haml (7.5.2)
-      prism (>= 1.1.0)
-      temple (>= 0.8.2)
-      thor
-      tilt
     honeybadger (6.10.3)
       logger
       ostruct
@@ -189,7 +183,6 @@ GEM
       mime-types-data (~> 3.2025, >= 3.2025.0507)
     mime-types-data (3.2026.1222)
     mini_mime (1.1.5)
-    mini_portile2 (2.8.9)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
@@ -206,9 +199,6 @@ GEM
     net-smtp (0.5.2)
       net-protocol
     nio4r (2.8.1)
-    nokogiri (1.20.0)
-      mini_portile2 (~> 2.8.2)
-      racc (~> 1.4)
     nokogiri (1.20.0-arm64-darwin)
       racc (~> 1.4)
     nokogiri (1.20.0-x86_64-linux-gnu)
@@ -223,7 +213,6 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    pg (1.7.1)
     pg (1.7.1-arm64-darwin)
     pg (1.7.1-x86_64-linux)
     pg (1.7.1-x86_64-linux-musl)
@@ -233,13 +222,7 @@ GEM
       mime-types (>= 3.0)
     pp (0.6.4)
       prettyprint
-    prettier (4.0.4)
-      syntax_tree (>= 4.0.1)
-      syntax_tree-haml (>= 2.0.0)
-      syntax_tree-rbs (>= 0.2.0)
-    prettier_print (1.2.1)
     prettyprint (0.2.1)
-    prism (2.3.0)
     prism (2.3.0-arm64-darwin)
     prism (2.3.0-x86_64-linux-gnu)
     prism (2.3.0-x86_64-linux-musl)
@@ -389,19 +372,7 @@ GEM
       redis-client (>= 0.29.0)
     simplecov (1.4.0)
       prism (>= 1.5, < 3)
-    syntax_tree (6.3.0)
-      prettier_print (>= 1.2.0)
-    syntax_tree-haml (4.0.3)
-      haml (>= 5.2)
-      prettier_print (>= 1.2.1)
-      syntax_tree (>= 6.0.0)
-    syntax_tree-rbs (1.0.0)
-      prettier_print
-      rbs
-      syntax_tree (>= 2.0.1)
-    temple (0.10.7)
     thor (1.5.0)
-    tilt (2.10.0)
     timeout (0.6.1)
     tsort (0.2.0)
     tzinfo (2.0.6)
@@ -449,7 +420,6 @@ DEPENDENCIES
   lograge
   ostruct
   pg (~> 1.1)
-  prettier
   puma (>= 5.0)
   rack-canonical-host
   rack-cors

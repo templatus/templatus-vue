@@ -10,7 +10,7 @@ Rack::Mime::MIME_TYPES['.webmanifest'] = 'application/manifest+json'
 require './app/middleware/client_ip_scrubber'
 
 Rails.application.config.middleware.insert_before ActionDispatch::RemoteIp,
-                          ClientIpScrubber
+                                                  ClientIpScrubber
 
 unless Rails.env.development?
   # Enable gzip compression
@@ -31,6 +31,6 @@ if Rails.application.config.x.app_host
     require './app/middleware/cloudfront_denier'
 
     Rails.application.config.middleware.use CloudfrontDenier,
-                    target: "https://#{Rails.application.config.x.app_host}"
+                                            target: "https://#{Rails.application.config.x.app_host}"
   end
 end

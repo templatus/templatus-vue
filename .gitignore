@@ -30,7 +30,6 @@
 
 public/assets
 node_modules
-.eslintcache
 
 # dotenv
 .env
